@@ -25,7 +25,7 @@ function Home({ apiUrl }) {
   const [productStock, setProductStock] = useState({})
 
   const boiledEggTotal = eggQuantity * 11
-  const bhurjiTotal = bhurjiQuantity * 35
+  const bhurjiTotal = bhurjiQuantity * 25
   const grandTotal = boiledEggTotal + bhurjiTotal
   const totalItems = eggQuantity + bhurjiQuantity
 
