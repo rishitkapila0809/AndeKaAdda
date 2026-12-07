@@ -1556,8 +1556,8 @@ inventory tracker */}
                   {order.eggBhurji > 0 && (
                     <p>
                       🍛 Egg Bhurji: {order.eggBhurji}
-                      {' × ₹35 = ₹'}
-                      {order.eggBhurji * 35}
+                      {' × ₹25 = ₹'}
+                      {order.eggBhurji * 25}
                     </p>
                   )}
 

@@ -276,7 +276,7 @@ function Sales({ apiUrl }) {
         id: 'eggBhurji',
         name: '🍛 Bhurji',
         quantity: totalBhurji,
-        sellingPrice: 35
+        sellingPrice: 25
       }
 
     ]

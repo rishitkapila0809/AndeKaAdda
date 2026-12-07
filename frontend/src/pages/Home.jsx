@@ -444,7 +444,7 @@ useEffect(() => {
         </h2>
 
         <p className="product-price-box">
-          ₹35 <span>per plate</span>
+          ₹25 <span>per plate</span>
         </p>
 
       </div>
